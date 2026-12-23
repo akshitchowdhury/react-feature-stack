@@ -4,13 +4,15 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import ColorCarousel from './Components/ColorCarousel'
+import Otp from './Components/Otp'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-    <ColorCarousel/>
+    {/* <ColorCarousel/> */}
+    <Otp/>
     </>
   )
 }
