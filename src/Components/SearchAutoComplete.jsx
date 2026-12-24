@@ -13,12 +13,8 @@ const SearchAutoComplete = () => {
       // const filteredData = []
       const query = value.trim().toLowerCase()
       setData([...technologies].filter(f=>f.name.toLowerCase().includes(query)))
-      // for(let i=0;i<data.length;i++){
-      //   if(data[i].name.includes(value)){
-      //     setData([...data.filter(f=>f.name.toLowerCase()!==value.toLowerCase())])
-      //   }
-      // }
-    
+      
+      
     }
   return (
   <>
@@ -27,12 +23,15 @@ const SearchAutoComplete = () => {
   onChange={(e)=>handleSearch(e)} value={searchText}
    />
     {
-        data.map((item,index)=>(<>
+    data.length!=0 ?     data.map((item,index)=>(<>
         <div key={item.id}>
             {item.name}
         </div>
         
         </>))
+        :(<>
+        <p>No results found</p>
+        </>)
     }
     </div>
   </>
