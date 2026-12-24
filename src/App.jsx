@@ -5,14 +5,16 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import ColorCarousel from './Components/ColorCarousel'
 import Otp from './Components/Otp'
+import SearchAutoComplete from './Components/SearchAutoComplete'
 
 function App() {
-  const [count, setCount] = useState(0)
+  
 
   return (
     <>
     {/* <ColorCarousel/> */}
-    <Otp/>
+    {/* <Otp/> */}
+    <SearchAutoComplete/>
     </>
   )
 }
